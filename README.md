@@ -1,35 +1,30 @@
 
-<!-- ========================================== -->
-<!--          ABHISHEK PATHARE PROFILE           -->
-<!-- ========================================== -->
+<!-- ================================================= -->
+<!--       ABHISHEK DNYANESHWAR PATHARE                -->
+<!--       ANIMATED GITHUB PROFILE README              -->
+<!-- ================================================= -->
 
 <div align="center">
 
-<!-- ANIMATED HEADER -->
+# 👋 HI, I'M ABHISHEK DNYANESHWAR PATHARE
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:2F80ED,100:92FE9D&height=220&section=header&text=Abhishek%20Pathare&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Electronics%20%26%20Telecommunication%20Engineering&descAlignY=60&descSize=17"/>
-
-<!-- TYPING ANIMATION -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:2F80ED,100:92FE9D&height=220&section=header&text=ABHISHEK%20PATHARE&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Electronics%20%26%20Telecommunication%20Engineering&descAlignY=60&descSize=17"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=00C9FF&center=true&vCenter=true&width=900&lines=Embedded+Systems+Enthusiast;IoT+Developer+%7C+Industrial+Automation;Electronics+%26+Telecommunication+Engineer;Exploring+R%26D+and+Innovation;Turning+Ideas+Into+Real+World+Solutions" />
 
 <br/>
 
-<!-- PROFILE BADGES -->
+<img src="https://komarev.com/ghpvc/?username=Abhishekpatil28&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge"/>
 
-<img src="https://komarev.com/ghpvc/?username=Abhishekpatil28&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" />
+<img src="https://img.shields.io/github/followers/Abhishekpatil28?label=Followers&style=for-the-badge&color=brightgreen"/>
 
-<img src="https://img.shields.io/github/followers/Abhishekpatil28?label=Followers&style=for-the-badge&color=brightgreen" />
-
-<img src="https://img.shields.io/github/stars/Abhishekpatil28?label=Total%20Stars&style=for-the-badge&color=yellow" />
+<img src="https://img.shields.io/github/stars/Abhishekpatil28?label=Total%20Stars&style=for-the-badge&color=yellow"/>
 
 </div>
 
 ---
 
-<!-- ABOUT ME -->
-
-## 👨‍💻 About Me
+## 👨‍💻 ABOUT ME
 
 <img align="right" width="190" src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif"/>
 
@@ -48,33 +43,29 @@ I'm passionate about exploring technology and developing innovative solutions us
 
 ---
 
-<!-- CODING ANIMATION -->
+## 💻 MY CODING WORLD
 
 <div align="center">
 
-## 💻 My Coding World
-
 <img width="380" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-### "Dream. Design. Develop. Innovate."
+### "DREAM. DESIGN. DEVELOP. INNOVATE."
 
 </div>
 
 ---
 
-<!-- TECH STACK -->
-
-## 🛠️ Technical Skills & Technologies
+## 🛠️ TECHNICAL SKILLS & TECHNOLOGIES
 
 <div align="center">
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=c,python,cpp" />
+<img src="https://skillicons.dev/icons?i=c,python,cpp"/>
 
 ### Development Tools
 
-<img src="https://skillicons.dev/icons?i=arduino,matlab,vscode,git,github,opencv" />
+<img src="https://skillicons.dev/icons?i=arduino,matlab,vscode,git,github,opencv"/>
 
 ### Embedded Systems & Hardware
 
@@ -112,9 +103,7 @@ I'm passionate about exploring technology and developing innovative solutions us
 
 ---
 
-<!-- PROJECTS -->
-
-## 🚀 Featured Projects
+## 🚀 FEATURED PROJECTS
 
 <table>
 <tr>
@@ -181,9 +170,7 @@ Built an autonomous maze-solving robot using STM32F411 with ToF sensors for shor
 
 ---
 
-<!-- INTERNSHIPS -->
-
-## 💼 Internship Experience
+## 💼 INTERNSHIP EXPERIENCE
 
 ### 🏭 AETOSVISION AI Solution Pvt. Ltd. — Nashik
 
@@ -207,9 +194,7 @@ Built an autonomous maze-solving robot using STM32F411 with ToF sensors for shor
 
 ---
 
-<!-- GITHUB STATS -->
-
-## 📊 GitHub Analytics
+## 📊 GITHUB ANALYTICS
 
 <div align="center">
 
@@ -225,9 +210,7 @@ Built an autonomous maze-solving robot using STM32F411 with ToF sensors for shor
 
 ---
 
-<!-- ACTIVITY GRAPH -->
-
-## 📈 Contribution Activity
+## 📈 CONTRIBUTION ACTIVITY
 
 <div align="center">
 
@@ -237,9 +220,7 @@ Built an autonomous maze-solving robot using STM32F411 with ToF sensors for shor
 
 ---
 
-<!-- ACHIEVEMENTS -->
-
-## 🏆 Achievements & Recognition
+## 🏆 ACHIEVEMENTS & RECOGNITION
 
 <div align="center">
 
@@ -257,9 +238,7 @@ Built an autonomous maze-solving robot using STM32F411 with ToF sensors for shor
 
 ---
 
-<!-- CERTIFICATIONS -->
-
-## 📜 Certifications
+## 📜 CERTIFICATIONS
 
 - 🐍 Python 3.4.3 Certification — Spoken Tutorial, IIT Bombay (October 2024).
 - 🔌 Arduino Certification — Spoken Tutorial, IIT Bombay (March 2025).
@@ -267,9 +246,7 @@ Built an autonomous maze-solving robot using STM32F411 with ToF sensors for shor
 
 ---
 
-<!-- LEADERSHIP -->
-
-## 🎯 Leadership & Responsibilities
+## 🎯 LEADERSHIP & RESPONSIBILITIES
 
 - Volunteer — National Service Scheme, KKWIEER (Present).
 - Treasurer — SPARK Club, Department of E&TC, KKWIEER (2025–26).
@@ -279,9 +256,7 @@ Built an autonomous maze-solving robot using STM32F411 with ToF sensors for shor
 
 ---
 
-<!-- EDUCATION -->
-
-## 🎓 Education
+## 🎓 EDUCATION
 
 | Qualification | Institution | Performance |
 |---|---|---|
@@ -291,18 +266,14 @@ Built an autonomous maze-solving robot using STM32F411 with ToF sensors for shor
 
 ---
 
-<!-- EXTRACURRICULAR -->
-
-## 🤖 Extracurricular Activities
+## 🤖 EXTRACURRICULAR ACTIVITIES
 
 - Participated in Robotex India 2026, national-level robotics competition at MIT ADT University, Pune.
 - Participated in Mindspark 2025 (Bot Wrestling), COEP Technological University, Pune.
 
 ---
 
-<!-- GITHUB TROPHIES -->
-
-## 🏅 GitHub Trophies
+## 🏅 GITHUB TROPHIES
 
 <div align="center">
 
@@ -312,9 +283,7 @@ Built an autonomous maze-solving robot using STM32F411 with ToF sensors for shor
 
 ---
 
-<!-- CONNECT -->
-
-## 🌐 Connect With Me
+## 🌐 CONNECT WITH ME
 
 <div align="center">
 
@@ -332,17 +301,15 @@ Built an autonomous maze-solving robot using STM32F411 with ToF sensors for shor
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=00C9FF&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile!;Let's+Connect+and+Build+Something+Amazing!;Keep+Learning.+Keep+Innovating." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=00C9FF&center=true&vCenter=true&width=650&lines=Thanks+for+visiting+my+profile!;Let's+Connect+and+Build+Something+Amazing!;Keep+Learning.+Keep+Innovating."/>
 
 </div>
 
 ---
 
-<!-- ANIMATED FOOTER -->
-
 <div align="center">
 
-### ✨ Turning Ideas Into Connected, Intelligent Solutions ✨
+### ✨ TURNING IDEAS INTO CONNECTED, INTELLIGENT SOLUTIONS ✨
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:92FE9D,50:2F80ED,100:00C9FF&height=130&section=footer"/>
 
