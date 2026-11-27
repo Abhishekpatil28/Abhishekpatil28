@@ -26,8 +26,6 @@
 
 ## 👨‍💻 ABOUT ME
 
-<img align="right" width="190" src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif"/>
-
 Hello! I'm **Abhishek Dnyaneshwar Pathare**, an Electronics and Telecommunication Engineering student at **K. K. Wagh Institute of Engineering Education & Research, Nashik**.
 
 I'm passionate about exploring technology and developing innovative solutions using electronics, programming, and hardware integration.
